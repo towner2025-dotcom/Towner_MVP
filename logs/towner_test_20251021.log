@@ -1,0 +1,193 @@
+2025-10-21 11:51:08 - INFO - Configuring Pytest
+2025-10-21 11:51:08 - INFO - Test execution metadata configured
+2025-10-21 11:51:08 - INFO - 
+====================================================================================================
+2025-10-21 11:51:08 - INFO - 🚀 TEST EXECUTION STARTED
+2025-10-21 11:51:08 - INFO - Project: Towner Automation Framework
+2025-10-21 11:51:08 - INFO - Tester: Abbas_Dudekula
+2025-10-21 11:51:08 - INFO - Timestamp: 2025-10-21 11:51:08
+2025-10-21 11:51:08 - INFO - ====================================================================================================
+
+2025-10-21 11:51:08 - INFO - 
+================================================================================
+2025-10-21 11:51:08 - INFO - Starting Test: test_create_company
+2025-10-21 11:51:08 - INFO - ================================================================================
+2025-10-21 11:51:08 - INFO - 
+====================================================================================================
+2025-10-21 11:51:08 - INFO - 🚀 INITIALIZING SESSION - ONE TIME LOGIN
+2025-10-21 11:51:08 - INFO - ====================================================================================================
+2025-10-21 11:51:08 - INFO - Initializing chrome browser
+2025-10-21 11:51:11 - INFO - Browser chrome initialized and maximized
+2025-10-21 11:51:18 - INFO - Navigated to: https://dashboard.towner.taxi/#/
+2025-10-21 11:51:18 - INFO - ====================================================================================================
+2025-10-21 11:51:18 - INFO - 🔐 PERFORMING ONE-TIME LOGIN FOR SESSION
+2025-10-21 11:51:18 - INFO - ====================================================================================================
+2025-10-21 11:51:18 - INFO - 👤 Logging in with user: dudekulaabbas174@gmail.com
+2025-10-21 11:51:19 - INFO - ✅ LOGIN SUCCESSFUL - Session Started
+2025-10-21 11:51:19 - INFO - ====================================================================================================
+
+2025-10-21 11:51:19 - INFO - Test 02: Creating New Company
+2025-10-21 11:51:19 - INFO - 📝 Generated company data: {'company_name': 'FhRJFrs', 'email': 'wgOAv@oxb.com', 'password': '9@QGtQ@w', 'phone': '0755978448', 'gst_text': '22', 'gst_number': '38KYIFR5008Q8A2'}
+2025-10-21 11:51:19 - INFO - 🏢 Navigating to Company Module
+2025-10-21 11:51:25 - INFO - ✍️ Filling company details
+2025-10-21 11:51:30 - INFO - 📍 Selecting location
+2025-10-21 11:51:43 - INFO - 📄 Entering GST information
+2025-10-21 11:51:44 - INFO - 🏙️ Selecting service city and company type
+2025-10-21 11:51:48 - INFO - 💰 Setting commission rates
+2025-10-21 11:51:49 - INFO - ✅ Submitting company creation form
+2025-10-21 11:51:49 - INFO - ✅ Test PASSED: Company 'FhRJFrs' created successfully
+2025-10-21 11:51:49 - INFO - ✅ Test PASSED: test_create_company
+2025-10-21 11:51:49 - INFO - ================================================================================
+2025-10-21 11:51:49 - INFO - Finished Test: test_create_company
+2025-10-21 11:51:49 - INFO - ================================================================================
+
+2025-10-21 11:51:49 - INFO - 
+================================================================================
+2025-10-21 11:51:49 - INFO - Starting Test: test_search_company_by_type[name]
+2025-10-21 11:51:49 - INFO - ================================================================================
+2025-10-21 11:51:49 - INFO - Test 03: Searching Company by NAME
+2025-10-21 11:51:49 - INFO - ✅ Company data loaded: {'company_name': 'FhRJFrs', 'email': 'wgOAv@oxb.com', 'password': '9@QGtQ@w', 'phone': '0755978448', 'gst_text': '22', 'gst_number': '38KYIFR5008Q8A2'}
+2025-10-21 11:51:49 - INFO - 🏢 Navigating to Company List
+2025-10-21 11:52:01 - ERROR - ❌ Test FAILED: test_search_company_by_type[name]
+2025-10-21 11:52:01 - ERROR - 📸 Screenshot saved: screenshots\test_search_company_by_type[name]_20251021_115201.png
+2025-10-21 11:52:01 - INFO - ================================================================================
+2025-10-21 11:52:01 - INFO - Finished Test: test_search_company_by_type[name]
+2025-10-21 11:52:01 - INFO - ================================================================================
+
+2025-10-21 11:52:01 - INFO - 
+================================================================================
+2025-10-21 11:52:01 - INFO - Starting Test: test_search_company_by_type[email]
+2025-10-21 11:52:01 - INFO - ================================================================================
+2025-10-21 11:52:01 - INFO - Test 03: Searching Company by EMAIL
+2025-10-21 11:52:01 - INFO - ✅ Company data loaded: {'company_name': 'FhRJFrs', 'email': 'wgOAv@oxb.com', 'password': '9@QGtQ@w', 'phone': '0755978448', 'gst_text': '22', 'gst_number': '38KYIFR5008Q8A2'}
+2025-10-21 11:52:01 - INFO - 🏢 Navigating to Company List
+2025-10-21 11:52:06 - INFO - 🔍 Searching company by email: wgOAv@oxb.com
+2025-10-21 11:52:21 - ERROR - ❌ Test FAILED: test_search_company_by_type[email]
+2025-10-21 11:52:21 - ERROR - 📸 Screenshot saved: screenshots\test_search_company_by_type[email]_20251021_115221.png
+2025-10-21 11:52:21 - INFO - ================================================================================
+2025-10-21 11:52:21 - INFO - Finished Test: test_search_company_by_type[email]
+2025-10-21 11:52:21 - INFO - ================================================================================
+
+2025-10-21 11:52:21 - INFO - 
+================================================================================
+2025-10-21 11:52:21 - INFO - Starting Test: test_search_company_by_type[phone]
+2025-10-21 11:52:21 - INFO - ================================================================================
+2025-10-21 11:52:21 - INFO - Test 03: Searching Company by PHONE
+2025-10-21 11:52:21 - INFO - ✅ Company data loaded: {'company_name': 'FhRJFrs', 'email': 'wgOAv@oxb.com', 'password': '9@QGtQ@w', 'phone': '0755978448', 'gst_text': '22', 'gst_number': '38KYIFR5008Q8A2'}
+2025-10-21 11:52:21 - INFO - 🏢 Navigating to Company List
+2025-10-21 11:52:33 - ERROR - ❌ Test FAILED: test_search_company_by_type[phone]
+2025-10-21 11:52:33 - ERROR - 📸 Screenshot saved: screenshots\test_search_company_by_type[phone]_20251021_115233.png
+2025-10-21 11:52:33 - INFO - ================================================================================
+2025-10-21 11:52:33 - INFO - Finished Test: test_search_company_by_type[phone]
+2025-10-21 11:52:33 - INFO - ================================================================================
+
+2025-10-21 11:52:33 - INFO - 
+====================================================================================================
+2025-10-21 11:52:33 - INFO - 🔚 CLOSING SESSION - Cleaning up
+2025-10-21 11:52:33 - INFO - ====================================================================================================
+2025-10-21 11:52:36 - INFO - Browser closed successfully
+2025-10-21 11:52:36 - INFO - 
+====================================================================================================
+2025-10-21 11:52:36 - INFO - 🏁 TEST EXECUTION COMPLETED
+2025-10-21 11:52:36 - INFO - Status: ❌ FAILED (Exit Code: 1)
+2025-10-21 11:52:36 - INFO - Exit Status Code: 1
+2025-10-21 11:52:36 - INFO - Timestamp: 2025-10-21 11:52:36
+2025-10-21 11:52:36 - INFO - ====================================================================================================
+
+2025-10-21 11:52:41 - INFO - Configuring Pytest
+2025-10-21 11:52:41 - INFO - Test execution metadata configured
+2025-10-21 11:52:41 - INFO - 
+====================================================================================================
+2025-10-21 11:52:41 - INFO - 🚀 TEST EXECUTION STARTED
+2025-10-21 11:52:41 - INFO - Project: Towner Automation Framework
+2025-10-21 11:52:41 - INFO - Tester: Abbas_Dudekula
+2025-10-21 11:52:41 - INFO - Timestamp: 2025-10-21 11:52:41
+2025-10-21 11:52:41 - INFO - ====================================================================================================
+
+2025-10-21 11:52:41 - INFO - 
+================================================================================
+2025-10-21 11:52:41 - INFO - Starting Test: test_create_company
+2025-10-21 11:52:41 - INFO - ================================================================================
+2025-10-21 11:52:41 - INFO - 
+====================================================================================================
+2025-10-21 11:52:41 - INFO - 🚀 INITIALIZING SESSION - ONE TIME LOGIN
+2025-10-21 11:52:41 - INFO - ====================================================================================================
+2025-10-21 11:52:41 - INFO - Initializing chrome browser
+2025-10-21 11:52:44 - INFO - Browser chrome initialized and maximized
+2025-10-21 11:52:45 - INFO - Navigated to: https://dashboard.towner.taxi/#/
+2025-10-21 11:52:45 - INFO - ====================================================================================================
+2025-10-21 11:52:45 - INFO - 🔐 PERFORMING ONE-TIME LOGIN FOR SESSION
+2025-10-21 11:52:45 - INFO - ====================================================================================================
+2025-10-21 11:52:52 - INFO - 👤 Logging in with user: dudekulaabbas174@gmail.com
+2025-10-21 11:52:53 - INFO - ✅ LOGIN SUCCESSFUL - Session Started
+2025-10-21 11:52:53 - INFO - ====================================================================================================
+
+2025-10-21 11:52:53 - INFO - Test 02: Creating New Company
+2025-10-21 11:52:53 - INFO - 📝 Generated company data: {'company_name': 'wFfHmwJ', 'email': 'RiNzu@xPF.com', 'password': '1m0V@NPd', 'phone': '3740395160', 'gst_text': '20', 'gst_number': '36VTNCD6363P6S7'}
+2025-10-21 11:52:53 - INFO - 🏢 Navigating to Company Module
+2025-10-21 11:52:59 - INFO - ✍️ Filling company details
+2025-10-21 11:53:04 - INFO - 📍 Selecting location
+2025-10-21 11:53:19 - INFO - 📄 Entering GST information
+2025-10-21 11:53:19 - INFO - 🏙️ Selecting service city and company type
+2025-10-21 11:53:24 - INFO - 💰 Setting commission rates
+2025-10-21 11:53:25 - INFO - ✅ Submitting company creation form
+2025-10-21 11:53:25 - INFO - ✅ Test PASSED: Company 'wFfHmwJ' created successfully
+2025-10-21 11:53:25 - INFO - ✅ Test PASSED: test_create_company
+2025-10-21 11:53:25 - INFO - ================================================================================
+2025-10-21 11:53:25 - INFO - Finished Test: test_create_company
+2025-10-21 11:53:25 - INFO - ================================================================================
+
+2025-10-21 11:53:25 - INFO - 
+================================================================================
+2025-10-21 11:53:25 - INFO - Starting Test: test_search_company_by_type[name]
+2025-10-21 11:53:25 - INFO - ================================================================================
+2025-10-21 11:53:25 - INFO - Test 03: Searching Company by NAME
+2025-10-21 11:53:25 - INFO - ✅ Company data loaded: {'company_name': 'wFfHmwJ', 'email': 'RiNzu@xPF.com', 'password': '1m0V@NPd', 'phone': '3740395160', 'gst_text': '20', 'gst_number': '36VTNCD6363P6S7'}
+2025-10-21 11:53:25 - INFO - 🏢 Navigating to Company List
+2025-10-21 11:53:38 - ERROR - ❌ Test FAILED: test_search_company_by_type[name]
+2025-10-21 11:53:38 - ERROR - 📸 Screenshot saved: screenshots\test_search_company_by_type[name]_20251021_115338.png
+2025-10-21 11:53:38 - INFO - ================================================================================
+2025-10-21 11:53:38 - INFO - Finished Test: test_search_company_by_type[name]
+2025-10-21 11:53:38 - INFO - ================================================================================
+
+2025-10-21 11:53:38 - INFO - 
+================================================================================
+2025-10-21 11:53:38 - INFO - Starting Test: test_search_company_by_type[email]
+2025-10-21 11:53:38 - INFO - ================================================================================
+2025-10-21 11:53:38 - INFO - Test 03: Searching Company by EMAIL
+2025-10-21 11:53:38 - INFO - ✅ Company data loaded: {'company_name': 'wFfHmwJ', 'email': 'RiNzu@xPF.com', 'password': '1m0V@NPd', 'phone': '3740395160', 'gst_text': '20', 'gst_number': '36VTNCD6363P6S7'}
+2025-10-21 11:53:38 - INFO - 🏢 Navigating to Company List
+2025-10-21 11:53:42 - INFO - 🔍 Searching company by email: RiNzu@xPF.com
+2025-10-21 11:53:47 - INFO - ✅ Company found by email: RiNzu@xPF.com
+2025-10-21 11:53:47 - INFO - 📊 Total results found: 1
+2025-10-21 11:53:47 - INFO - ✅ Test PASSED: test_search_company_by_type[email]
+2025-10-21 11:53:47 - INFO - ================================================================================
+2025-10-21 11:53:47 - INFO - Finished Test: test_search_company_by_type[email]
+2025-10-21 11:53:47 - INFO - ================================================================================
+
+2025-10-21 11:53:47 - INFO - 
+================================================================================
+2025-10-21 11:53:47 - INFO - Starting Test: test_search_company_by_type[phone]
+2025-10-21 11:53:47 - INFO - ================================================================================
+2025-10-21 11:53:47 - INFO - Test 03: Searching Company by PHONE
+2025-10-21 11:53:47 - INFO - ✅ Company data loaded: {'company_name': 'wFfHmwJ', 'email': 'RiNzu@xPF.com', 'password': '1m0V@NPd', 'phone': '3740395160', 'gst_text': '20', 'gst_number': '36VTNCD6363P6S7'}
+2025-10-21 11:53:47 - INFO - 🏢 Navigating to Company List
+2025-10-21 11:53:59 - ERROR - ❌ Test FAILED: test_search_company_by_type[phone]
+2025-10-21 11:53:59 - ERROR - 📸 Screenshot saved: screenshots\test_search_company_by_type[phone]_20251021_115359.png
+2025-10-21 11:53:59 - INFO - ================================================================================
+2025-10-21 11:53:59 - INFO - Finished Test: test_search_company_by_type[phone]
+2025-10-21 11:53:59 - INFO - ================================================================================
+
+2025-10-21 11:53:59 - INFO - 
+====================================================================================================
+2025-10-21 11:53:59 - INFO - 🔚 CLOSING SESSION - Cleaning up
+2025-10-21 11:53:59 - INFO - ====================================================================================================
+2025-10-21 11:54:03 - INFO - Browser closed successfully
+2025-10-21 11:54:03 - INFO - 
+====================================================================================================
+2025-10-21 11:54:03 - INFO - 🏁 TEST EXECUTION COMPLETED
+2025-10-21 11:54:03 - INFO - Status: ❌ FAILED (Exit Code: 1)
+2025-10-21 11:54:03 - INFO - Exit Status Code: 1
+2025-10-21 11:54:03 - INFO - Timestamp: 2025-10-21 11:54:03
+2025-10-21 11:54:03 - INFO - ====================================================================================================
+
